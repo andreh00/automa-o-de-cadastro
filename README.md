@@ -2,7 +2,7 @@
 
 Script em Python que lê um arquivo CSV e cadastra produtos automaticamente.
 
-#ferramentas
+# ferramentas
 Python
 
 # Como usar
